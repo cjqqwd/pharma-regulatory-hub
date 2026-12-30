@@ -1,0 +1,10 @@
+[
+ {"name":"NMPA","region":"中国","url":"https://www.nmpa.gov.cn/yaopin/ypggtg/index.html","host":"www.nmpa.gov.cn","enabled":true},
+ {"name":"CDE","region":"中国","url":"https://www.cde.org.cn/","host":"www.cde.org.cn","enabled":true},
+ {"name":"上海药监局","region":"中国","url":"https://yjj.sh.gov.cn/qtgzwj/","host":"yjj.sh.gov.cn","enabled":true},
+ {"name":"上海药监局","region":"中国","url":"https://yjj.sh.gov.cn/zcwjlm/index.html","host":"yjj.sh.gov.cn","enabled":true},
+ {"name":"TGA","region":"澳大利亚","url":"https://www.tga.gov.au/resources/industry-guidance-and-resources","host":"www.tga.gov.au","enabled":false},
+ {"name":"TGA Citizen Space","region":"澳大利亚","url":"https://consultations.tga.gov.au/","host":"consultations.tga.gov.au","enabled":false},
+ {"name":"MFDS","region":"韩国","url":"https://www.mfds.go.kr/eng/brd/m_1127/list.do","host":"www.mfds.go.kr","enabled":false},
+ {"name":"ICH","region":"国际","url":"https://www.ich.org/","host":"www.ich.org","enabled":false}
+]
